@@ -1,4 +1,3 @@
-Welcome to the Agile_Demo wiki!
 
 ## Definition of Ready (när är en issue "sprint ready")
 * Oberoende – allt som behövs finns beskrivet i kortet
